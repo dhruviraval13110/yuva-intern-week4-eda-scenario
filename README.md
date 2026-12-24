@@ -2,4 +2,5 @@
 
 Educational project demonstrating EDA and a hypothetical farm revenue stress scenario.
 
+
 **Important:** All values are hypothetical and not verified farm or market data.
