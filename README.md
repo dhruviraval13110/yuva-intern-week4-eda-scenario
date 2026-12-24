@@ -1,5 +1,6 @@
 # Week 4: EDA and Scenario Simulation in Agribusiness
 
+
 Educational project demonstrating EDA and a hypothetical farm revenue stress scenario.
 
 
